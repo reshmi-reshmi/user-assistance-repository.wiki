@@ -4,3 +4,6 @@ Here is my documentation
 
 | column 1 | column 2 | column 3 | column 4 |
 --- | --- | --- | ---
+
+
+![beach](https://github.com/reshmi-reshmi/user-assistance-repository/blob/main/JINE8835.JPG)
